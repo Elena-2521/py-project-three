@@ -1,22 +1,29 @@
-#  Weather Forecast Python App (Version 1)
+## Weather Forecast Python App (Version-2)
 
-A simple Python command-line app that fetches and displays the current weather information for a given city using the **OpenWeatherMap API**.
+This is a simple Python-based console application that fetches and displays the current weather forecast for any city using the OpenWeatherMap API.
+It also saves each forecast into a .csv file for logging and further analysis.
 
-##  Features
-- Get real-time:
-  - Temperature (in Celsius)
-  - Weather description
-  - Humidity level
-  - Wind speed
+## Features
+- Takes city name as user input
+- Fetches real-time weather data from OpenWeatherMap API
+- Displays:
+1) Temperature (°C)
+2) Weather Description
+3) Humidity (%)
+4) Wind Speed (kmph)
+5) Date and Time
+- Appends the weather report to a CSV file (weather_forecast.csv) using the csv module
+- Automatically adds a header if the CSV file doesn’t exist
+- CSV file is stored inside a folder named py-project-three
 
-## Requirements
-- Python 3
-- `requests` library
-- OpenWeatherMap API key
+## Technologies Used
+- Python 3.x
+- requests
+- csv
+datetime
+- os
+- OpenWeatherMap API
 
-## Setup & Usage
+## Author
+Alina Bukhari
 
-1. Install the `requests` library (if not already installed):
-
-   ```bash
-   pip install requests
