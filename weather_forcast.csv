@@ -1,5 +1,6 @@
-Date & Time,City Name,Temperature (°C),Weather Description,Humidity (%),Wind Speed (kmph)
+Date & Time,City Name,Temperature (Â°C),Weather Description,Humidity (%),Wind Speed (kmph)
 2025-07-24 13:42:43,Nowshera,24.97,Overcast clouds,67,1.08
 2025-07-24 17:36:04,Istanbul,34.28,Clear sky,38,8.49
 2025-07-24 17:37:21,New York,23.64,Overcast clouds,69,3.88
 2025-07-24 17:37:35,Seoul,28.04,Clear sky,78,1.36
+2025-07-24 18:33:22,Busan,26.52,Clear sky,79,3.15
