@@ -1,29 +1,50 @@
-## Weather Forecast Python App (Version-3)
+# Weather Forecast App Pro (Version 4.0)
 
-A simple Python command-line app that fetches real-time weather data for a given city using the OpenWeatherMap API and stores the results in a CSV file using Pandas.
+A professional-grade Python GUI application that fetches real-time weather data for any city using the OpenWeatherMap API. Features a modern interface, live icons, and history tracking.
 
 ## Features
 
-- Fetches current weather data by city name.
-- Displays temperature, weather description, humidity, wind speed, and timestamp.
-- Appends every new report into a CSV file.
-- Stores weather history in a structured and readable format using pandas.
-- Automatically handles file creation and appending.
+- **Modern GUI**: Built with Tkinter and ttk for a clean, responsive interface.
+- **Real-Time Data**: Fetches temperature, humidity, wind speed, and descriptions instantly.
+- **Weather Icons**: Visual representation of current weather conditions.
+- **History Tracking**: Automatically saves search history to a CSV file and displays recent searches in the app.
+- **Robust Error Handling**: Gracefully handles invalid city names and network issues.
 
 ## Technologies Used
 
-- Python
-- requests – For making API calls
-- pandas – For managing and saving weather data
-- datetime – To timestamp each report
-- os – For file and environment handling
+- **Python 3.x**
+- **Tkinter** (Standard GUI framework)
+- **Requests** (API calls)
+- **Pandas** (Data management)
+- **Pillow (PIL)** (Image processing for icons)
+- **OpenWeatherMap API**
 
-## Ideas for Future Versions
+## Setup & Usage
 
-- Add weather icon support
-- Build a GUI using Tkinter or PyQt
-- Allow multiple cities in one run
-- Support for saving CSV to cloud (e.g., Google Drive)
+1. **Install Dependencies:**
+   ```bash
+   pip install requests pandas pillow
+   ```
+
+2. **Environment Variable:**
+   Set your OpenWeatherMap API key in the environment variable `current_weather_data`.
+   
+   *Windows (PowerShell):*
+   ```powershell
+   $env:current_weather_data="your_api_key_here"
+   ```
+
+3. **Run the App:**
+   ```bash
+   python main.py
+   ```
+
+## Directory Structure
+
+- `main.py`: Entry point for the application.
+- `gui.py`: Handles the User Interface logic.
+- `weather_service.py`: Encapsulates API and data logic.
+- `weather_forcast.csv`: Stores search history.
 
 ## Author
--  Alina Bukhari
+- Alina Bukhari
